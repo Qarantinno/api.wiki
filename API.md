@@ -1,6 +1,6 @@
 # API description
 
-As IO found swagger redundant, I put it here
+As I found swagger redundant, I put it here
 
 # V1
 Not to waste a lot of time, the auth protection is going to be based on hard-coded client-id sent as a **header** \
@@ -34,3 +34,37 @@ Everything is required
 
 `OK: 201`\
 `403, 422`
+
+### Get moment summary
+`GET: /api/v1/stats/moment/:ISODateTime`\
+* example `/api/v1/stats/moment/2020-03-21T12:11:09`
+* the client id header is still required
+
+**Response**
+`OK: 200`
+```
+{
+ "hours": [
+    {
+      "name": "00:00",
+      "val": 20,
+    },
+    {
+      "name": "01:00",
+      "val": 9,
+    },
+    ... till 23:00
+ ],
+ "halves": [
+    {
+      "name": "00:00",
+      "val": 20,
+    },
+    {
+      "name": "00:30",
+      "val": 12,
+    },
+    ... till 23:30
+ ]
+}
+```
