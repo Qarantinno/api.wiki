@@ -47,22 +47,61 @@ Everything is required
  "hours": [
     {
       "name": "00:00",
-      "val": 20,
+      "val": 0.2,
     },
     {
       "name": "01:00",
-      "val": 9,
+      "val": 0.09,
     },
     ... till 23:00
  ],
  "halves": [
     {
       "name": "00:00",
-      "val": 20,
+      "val": 0.2,
     },
     {
       "name": "00:30",
-      "val": 12,
+      "val": 0.12,
+    },
+    ... till 23:30
+ ]
+}
+```
+
+### Get filtered stats
+`GET: /api/v1/stats/filtetred/`\
+* example `/api/v1/stats/filtetred/?place=product&placeModifier=super&weekDay=Any`
+* the client id header is still required
+
+Params:
+* `place` can be `product` or `any`
+* `placeModifier` can be `mini`,`super`,`hyper`,`any`
+* `weekDay` can be `any`,`mon`,`tue`,`wed`,`thu`,`fri`,`sat`,`sun` 
+
+**Response**
+`OK: 200`
+```
+{
+ "hours": [
+    {
+      "name": "00:00",
+      "val": 0.2,
+    },
+    {
+      "name": "01:00",
+      "val": 0.09,
+    },
+    ... till 23:00
+ ],
+ "halves": [
+    {
+      "name": "00:00",
+      "val": 0.2,
+    },
+    {
+      "name": "00:30",
+      "val": 0.12,
     },
     ... till 23:30
  ]
