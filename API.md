@@ -2,6 +2,34 @@
 
 As I found swagger redundant, I put it here
 
+# Consts
+```js
+const DEFS: {
+	PLACE: {
+		ANY: 'any',
+		PRODUCT: 'product',
+	},
+	PLACE_MODYFIER: {
+		MINI: 'mini',
+		SUPER: 'super',
+		HYPER: 'hyper',
+	},
+	SOURRCE_ID: {
+		WEB: 'web',
+	},
+	WEEK_DAY: {
+		ANY: 'any',
+		MON: 'mon',
+		TUE: 'tue',
+		WED: 'wed',
+		THU: 'thu',
+		FRI: 'fri',
+		SAT: 'sat',
+		SUN: 'sun',
+	}
+}
+```
+
 # V1
 Not to waste a lot of time, the auth protection is going to be based on hard-coded client-id sent as a **header** \
 `client-id: XXXXXXXXXX`, it's still half-secret value
