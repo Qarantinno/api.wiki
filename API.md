@@ -16,6 +16,8 @@ const DEFS: {
 	},
 	SOURRCE_ID: {
 		WEB: 'web',
+                GOOGLE: 'google',
+                YANDEX: 'yandex',
 	},
 	WEEK_DAY: {
 		ANY: 'any',
