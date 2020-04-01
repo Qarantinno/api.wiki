@@ -47,6 +47,7 @@ As well there will be a kind of throttling to protect from spaming
   "people": 10,
   "placeId": "product",
   "placeModifierId": "super",
+  "shootedAt": "2020-03-21T12:11:09+03:00",
   "trackingData": {
     "sessionId": "some_kind_of_user_identifier",
     "sourceId": "web",
@@ -56,6 +57,7 @@ As well there will be a kind of throttling to protect from spaming
 * `people` 0..100
 * `placeId` always `product` (means Product Store, that's only one allowe option for now)
 * `placeModifierId` 
+* `shootedAt` we have to take care about timezone only, and we can get the date/time itself based on the UTC of a server
 * `trackingData->>sessionId` must be produced by front, TBD
 * `trackingData->>sourceId` always `web` for web
 * Everything is required
