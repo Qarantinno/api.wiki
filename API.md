@@ -66,14 +66,14 @@ As well there will be a kind of throttling to protect from spaming
 
 `403` if the client-id is wrong
 
-`400` if invalid body
+`400` if an invalid body
 
 ### Get filtered stats
 `GET: /api/v1/stats/` 
 
 * example `/api/v1/stats?place=product&placeModifier=super&weekDay=Any&moment=2020-03-21T12:11:09`
 * the client id header is still required
-* to get a moment stats call like `/api/v1/stats?moment=2020-03-21T12:11:09`
+* to get a moment stats call like `/api/v1/stats?moment=2020-03-21T12:11:09+03:00`
 
 Params:
 * `place` can be `product` or `any`
