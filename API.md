@@ -55,59 +55,31 @@ As well there will be a kind of throttling to protect from spaming
 ```
 * `people` 0..100
 * `placeId` always `product` (means Product Store, that's only one allowe option for now)
-* `placeModifierId` can be `mini`,`super`,`hyper` accordingly mini/local, supermarket, hyper
-* `trackingData`->>`sessionId` must be produced by front, TBD
-* `trackingData`->>`sourceId` always `web` for web\
-Everything is required
+* `placeModifierId` 
+* `trackingData->>sessionId` must be produced by front, TBD
+* `trackingData->>sourceId` always `web` for web
+* Everything is required
 
 **Response**
 
-`OK: 201`\
-`403, 422`
+`OK: 201`
 
-### Get moment summary
-`GET: /api/v1/stats/moment/:ISODateTime`\
-* example `/api/v1/stats/moment/2020-03-21T12:11:09`
-* the client id header is still required
+`403` if the client-id is wrong
 
-**Response**
-`OK: 200`
-```
-{
- "hours": [
-    {
-      "name": "00:00",
-      "val": 0.2,
-    },
-    {
-      "name": "01:00",
-      "val": 0.09,
-    },
-    ... till 23:00
- ],
- "halves": [
-    {
-      "name": "00:00",
-      "val": 0.2,
-    },
-    {
-      "name": "00:30",
-      "val": 0.12,
-    },
-    ... till 23:30
- ]
-}
-```
+`400` if invalid body
 
 ### Get filtered stats
-`GET: /api/v1/stats/filtetred/`\
-* example `/api/v1/stats/filtetred/?place=product&placeModifier=super&weekDay=Any`
+`GET: /api/v1/stats/` 
+
+* example `/api/v1/stats?place=product&placeModifier=super&weekDay=Any&moment=2020-03-21T12:11:09`
 * the client id header is still required
+* to get a moment stats call like `/api/v1/stats?moment=2020-03-21T12:11:09`
 
 Params:
 * `place` can be `product` or `any`
 * `placeModifier` can be `mini`,`super`,`hyper`,`any`
 * `weekDay` can be `any`,`mon`,`tue`,`wed`,`thu`,`fri`,`sat`,`sun` 
+* `moment` can be ISO time, conflicts with `weekDay`, do not use both to get correct result
 
 **Response**
 `OK: 200`
@@ -137,3 +109,5 @@ Params:
  ]
 }
 ```
+
+`403` if the client-id is wrong
