@@ -28,30 +28,6 @@ const DEFS = {
     FRI: 'fri',
     SAT: 'sat',
     SUN: 'sun',
-  },
-  DB: {
-    PLACE: {
-      PRODUCT: 1,
-    },
-    PLACE_MODYFIER: {
-      MINI: 1,
-      SUPER: 2,
-      HYPER: 3,
-    },
-    SOURCE_ID: {
-      GOOGLE: 1,
-      YANDEX: 2,
-      WEB: 3,
-    },
-    WEEK_DAY: {
-      MON: 1,
-      TUE: 2,
-      WED: 3,
-      THU: 4,
-      FRI: 5,
-      SAT: 6,
-      SUN: 7,
-    },
   }
 }
 ```
