@@ -47,7 +47,7 @@ As well there will be a kind of throttling to protect from spaming
   "people": 10,
   "placeId": "product",
   "placeModifierId": "super",
-  "shootedAt": "2020-03-21T12:11:09+03:00",
+  "shotAt": "2020-03-21T12:11:09+03:00",
   "trackingData": {
     "sessionId": "some_kind_of_user_identifier",
     "sourceId": "web",
