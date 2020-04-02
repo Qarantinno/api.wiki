@@ -40,13 +40,15 @@ As well there will be a kind of throttling to protect from spaming
 
 ### Post a shot
 `POST: /api/v1/shots`
- 
+
 **Request body example**
 ```json
 {
   "people": 10,
-  "placeId": "product",
-  "placeModifierId": "super",
+  "place": {
+   "type": "product",
+   "modifier": "super",
+  }
   "shotAt": "2020-03-21T12:11:09+03:00",
   "trackingData": {
     "sessionId": "some_kind_of_user_identifier",
@@ -113,3 +115,57 @@ Params:
 ```
 
 `403` if the client-id is wrong
+
+### Internal [parsing service] add a place
+`POST: /api/v1/places` 201 
+
+**Request body example**
+```json
+{
+  "type": "product",
+  "modifier": "super",
+  "name": "Green",
+  "address": "\u0422\u0426 \u0421\u043a\u0430\u043b\u0430, Ulitsa Petra Glebki 5, Minsk, Belarus",
+  "coordinates": {
+    "lat": 53.90827480000001,
+    "lng": 27.4697201
+  },
+}
+```
+**Response**
+
+`OK: 201`
+```
+{
+  "id": 42,
+}
+```
+
+`403` if the client-id is wrong
+
+`400` if an invalid body
+
+### Internal [parsing service] making shots
+
+`POST: /api/v1/places/{id}/shots`
+
+**Request body example**
+```json
+{
+  "people": 10,
+  "shotAt": "2020-03-21T12:11:09+03:00",
+  "trackingData": {
+    "sourceId": "google",
+  }
+}
+```
+
+**Response**
+
+`OK: 201`
+
+`403` if the client-id is wrong
+
+`404` if the place isn't found
+
+`400` if an invalid body
