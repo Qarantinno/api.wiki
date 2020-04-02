@@ -117,7 +117,7 @@ Params:
 `403` if the client-id is wrong
 
 ### Internal [parsing service] add a place
-`POST: /api/v1/places` 201 
+`POST: /api/v1/places`
 
 **Request body example**
 ```json
@@ -135,7 +135,7 @@ Params:
 **Response**
 
 `OK: 201`
-```
+```json
 {
   "id": 42,
 }
