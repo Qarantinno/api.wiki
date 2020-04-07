@@ -34,7 +34,7 @@ const DEFS = {
 
 # V1
 Not to waste a lot of time, the auth protection is going to be based on hard-coded client-id sent as a **header** \
-`client-id: XXXXXXXXXX`, it's still half-secret value
+`client-token: XXXXXXXXXX`, it's still half-secret value
 \
 As well there will be a kind of throttling to protect from spaming
 
@@ -128,10 +128,10 @@ Params:
   "modifier": "super",
   "name": "Green",
   "address": "\u0422\u0426 \u0421\u043a\u0430\u043b\u0430, Ulitsa Petra Glebki 5, Minsk, Belarus",
-  "coordinates": {
+  "coordinate": {
     "lat": 53.90827480000001,
     "lng": 27.4697201
-  },
+  }
 }
 ```
 **Response**
