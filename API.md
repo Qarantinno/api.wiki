@@ -51,10 +51,7 @@ As well there will be a kind of throttling to protect from spaming
   },
   "source": "web",
   "shotAt": "2020-03-21T12:11:09+03:00",
-  "trackingData": {
-    "sessionId": "some_kind_of_user_identifier",
-    "sourceId": "web",
-  }
+  "{\"sessionId\": \"some_kind_of_user_identifier\", \"sourceId\": \"web\"}"
 }
 ```
 * `people` 0..100
@@ -139,7 +136,16 @@ Params:
 `OK: 201`
 ```json
 {
-  "id": 42,
+    "id": 4,
+    "name": "Green",
+    "type": "product",
+    "modifier": "super",
+    "address": "ТЦ Скала, Ulitsa Petra Glebki 5, Minsk, Belarus",
+    "coordinate": {
+        "id": 3,
+        "lat": 53.90827480000001,
+        "lng": 27.4697201
+    }
 }
 ```
 
@@ -156,9 +162,8 @@ Params:
 {
   "people": 10,
   "shotAt": "2020-03-21T12:11:09+03:00",
-  "trackingData": {
-    "sourceId": "google",
-  }
+  "source": "google",
+  "trackingData": "{\"sourceId\": \"google\" }"
 }
 ```
 
