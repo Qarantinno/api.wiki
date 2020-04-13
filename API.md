@@ -47,11 +47,14 @@ As well there will be a kind of throttling to protect from spaming
   "people": 10,
   "place": {
    "type": "product",
-   "modifier": "super",
+   "modifier": "super"
   },
   "source": "web",
-  "shotAt": "2020-03-21T12:11:09+03:00",
-  "{\"sessionId\": \"some_kind_of_user_identifier\", \"sourceId\": \"web\"}"
+  "shotAt": "2020-03-21T12:11:09.900+03:00",
+  "trackingData": {
+  	"sessionId": "some_kind_of_user_identifier",
+  	"sourceId": "web"
+  }
 }
 ```
 * `people` 0..100
@@ -163,7 +166,9 @@ Params:
   "people": 10,
   "shotAt": "2020-03-21T12:11:09+03:00",
   "source": "google",
-  "trackingData": "{\"sourceId\": \"google\" }"
+  "trackingData": {
+  	"sourceId": "google"
+  }
 }
 ```
 
