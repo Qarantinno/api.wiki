@@ -181,3 +181,33 @@ Params:
 `404` if the place isn't found
 
 `400` if an invalid body
+
+### Internal [parsing service] get places
+
+`GET /api/v1/places?name=removeme&address=ТЦ Скала, Ulitsa Petra Glebki 5, Minsk, Belarus&lat=42.03&lng=42.059679`
+
+The filters (get params) are not required
+
+**Response**
+
+`OK: 200`
+```json
+[
+    {
+        "id": 12,
+        "name": "Removeme",
+        "type": "product",
+        "modifier": "hyper",
+        "address": "Somewhere",
+        "coordinate": {
+            "id": 7,
+            "lat": 42.0,
+            "lng": 42.02
+        }
+    }
+]
+```
+
+`403` if the client-id is wrong
+
+`400` if an invalid body
